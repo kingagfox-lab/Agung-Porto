@@ -68,7 +68,7 @@ portofolio-agung-165/
    ```javascript
    const CONFIG_GAMBAR = {
        fotoAgung: "agung.png",
-       logoYumnaGarage: "yumnapng"
+       logoYumnaGarage: "yumna.png"
    };
    ```
 3. **Jalankan di Browser**
