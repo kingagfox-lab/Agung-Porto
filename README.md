@@ -1,91 +1,76 @@
-<div align="center">
-  <h1>⚡ Agung Setiyadi Widyanto — Personal Portfolio</h1>
-  <p>
-    <strong>Siswa Rekayasa Perangkat Lunak (SMKN 6 Surakarta) &bull; Founder &amp; Mekanik Yumna Garage 165</strong>
-  </p>
+🌐 Live Website
 
-  <p>
-    <img src="https://img.shields.io/badge/SMKN_6_Surakarta-RPL-c4ff00?style=for-the-badge&logoColor=black" alt="SMKN 6 Surakarta" />
-    <img src="https://img.shields.io/badge/Yumna_Garage-165-121212?style=for-the-badge&logo=honda&logoColor=c4ff00" alt="Yumna Garage 165" />
-    <img src="https://img.shields.io/badge/Responsive-Mobile_%26_Desktop-0a0a0a?style=for-the-badge" alt="Responsive" />
-  </p>
-</div>
+Kunjungi website portofolio secara langsung melalui GitHub Pages:
+👉 https://kingagfox-lab.github.io/Agung-Porto/
 
----
+📌 Tentang Proyek Ini
 
-## 📌 Tentang Proyek Ini
+Website portofolio multi-halaman dengan konsep desain Dark Brutalist Modern (#0a0a0a) dan aksen warna Neon Lime (#c4ff00) yang responsif untuk perangkat desktop maupun mobile. Proyek ini memadukan dua bidang keahlian utama yang saya tekuni di Sumber, Banjarsari, Surakarta:
 
-Website portofolio pribadi yang mengusung desain **Dark Brutalist Modern** dengan aksen warna **Neon Lime (`#c4ff00`)**. Proyek ini merepresentasikan dua sisi identitas saya yang berdomisili di **Sumber, Banjarsari, Surakarta**:
+Software Engineering (RPL): Pelajar jurusan Rekayasa Perangkat Lunak di SMKN 6 Surakarta yang berpengalaman mengelola database kantoran skala besar dan merancang antarmuka UI/UX modern.
 
-1. **Software Engineering (RPL):** Pelajar jurusan Rekayasa Perangkat Lunak di **SMKN 6 Surakarta** yang berfokus pada pengembangan web modern, perancangan database, dan antarmuka responsif.
-2. **Otomotif & Bengkel Mandiri:** Pendiri sekaligus mekanik di **Yumna Garage 165**, melayani perawatan rutin, tune-up harian, serta kelistrikan motor.
+Yumna Garage 165 & Balap Legal: Pendiri dan mekanik bengkel Yumna Garage 165 yang melayani perawatan mesin harian hingga racikan balap resmi, serta aktif meraih podium kejuaraan.
 
----
+✨ Fitur Utama Website
 
-## ✨ Fitur Utama
+Interactive Halftone Particle Typography: Teks nama AGUNG SETIYADI berbasis HTML5 Canvas yang bereaksi menyebar dan menyala neon saat disentuh kursor mouse atau layar sentuh.
 
-- **Interactive Halftone Particle Typography:** Teks nama **AGUNG SETIYADI** pada bagian *Hero* tersusun dari ratusan partikel titik berbasis *HTML5 Canvas* yang bereaksi saat disentuh kursor maupun layar sentuh HP.
-- **Fully Responsive Layout:** Tampilan otomatis menyesuaikan ukuran layar mulai dari *smartphone*, tablet, hingga layar laptop/desktop.
-- **Konfigurasi Foto & Logo Mudah:** Jalur foto profil dan logo **Yumna Garage 165** dipusatkan pada satu objek konfigurasi (`CONFIG_GAMBAR`) di `script.js`.
-- **Interactive Project Cards & Modal:** Kartu karya RPL dan sistem bengkel dengan fitur geser horizontal (*carousel*) serta jendela *modal* detail proyek.
-- **Quick Contact Copy:** Fitur salin alamat email otomatis dalam sekali klik disertai notifikasi *toast*.
+Multi-Page Architecture: Terdiri dari halaman utama (index.html), halaman khusus bengkel (yumna-garage.html), dan halaman pencapaian (prestasi.html).
 
----
+Validasi Formulir & Penanganan Error: Dilengkapi formulir kontak dengan validasi HTML (required, type), atribut alt pada seluruh gambar dengan fallback otomatis, serta halaman khusus 404.html.
 
-## 🛠️ Teknologi yang Digunakan
+Konfigurasi Gambar Terpusat: Seluruh foto profil, logo bengkel, dokumentasi workshop, dan foto piala dapat diganti dengan mudah melalui objek CONFIG_GAMBAR di script.js.
 
-| Teknologi | Kegunaan |
-| :--- | :--- |
-| ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white) | Struktur semantik halaman web & elemen Canvas |
-| ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white) | Animasi *marquee*, kustomisasi *scrollbar*, dan kursor kustom |
-| ![TailwindCSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=flat-square&logo=tailwind-css&logoColor=white) | Sistem *grid* dan tata letak responsif di semua ukuran layar |
-| ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black) | Simulasi fisika partikel titik, navigasi mobile, dan logika *modal* |
+🔧 Layanan Bengkel Yumna Garage 165
 
----
+Service 2 Tak: Penyetelan karburator, pembersihan ruang bakar & knalpot, setting pompa oli samping, dan restorasi tenaga mesin 2-langkah.
 
-## 📂 Struktur Folder
+Service 4 Tak: Perawatan rutin harian motor matic, bebek, maupun sport 4-tak (injektor/throttle body, CVT, klep, dan kelistrikan).
 
-```text
-portofolio-agung-165/
-├── index.html              # Halaman utama website
-├── style.css               # Styling tambahan & animasi
-├── script.js               # Logika interaktif & konfigurasi gambar
-├── foto-agung.jpg          # Foto profil Agung Setiyadi Widyanto
-├── logo-yumna-garage.png   # Logo bengkel Yumna Garage 165
+Tune Up Performa: Kalibrasi pengapian, porting ringan, dan optimalisasi rasio bahan bakar untuk tarikan yang lebih responsif.
+
+Bore Up Presisi: Peningkatan kapasitas kubikasi (CC) mesin dengan perhitungan rasio kompresi dan durasi noken as yang akurat.
+
+Modifikasi Berat & Racikan Balap: Rombak total sektor mesin, pengapian, dan kaki-kaki untuk kebutuhan Drag Race, Road Race, maupun Prostreet.
+
+🏆 Rekam Jejak & Prestasi
+
+Kelas 10 (Teknologi & RPL):
+
+Dipercaya memegang dan mengelola database kantoran skala besar bersama kakak kelas.
+
+Mulai mendalami UI/UX Design sejak pertengahan semester kelas 10 dan menerapkannya ke pengembangan web responsif.
+
+Kelas 11 (Otomotif, Balap Legal & Sponsorship):
+
+Aktif di dunia otomotif khususnya ajang balap legal (Drag Race & Road Race).
+
+Yumna Garage 165 berhasil memborong piala dari berbagai kelas bergengsi, yaitu Black Drag FU Wungkul, Road Race, dan MX Prostreet.
+
+Berhasil memikat pabrikan pembuat bahan-bahan modifikasi motor untuk resmi mensponsori Yumna Garage 165.
+
+📂 Struktur File Proyek
+
+Agung-Porto/
+├── index.html              # Halaman utama portofolio & form kontak tervalidasi
+├── yumna-garage.html       # Halaman detail layanan bengkel Yumna Garage 165
+├── prestasi.html           # Halaman rekam jejak IT (Kelas 10) & piala balap (Kelas 11)
+├── 404.html                # Halaman penanganan kesalahan URL tidak ditemukan
+├── style.css               # Konfigurasi tema gelap, animasi marquee & custom cursor
+├── script.js               # Animasi partikel kanvas, modal proyek & konfigurasi gambar
+├── agung.png               # Foto profil Agung Setiyadi Widyanto
+├── yumna.png               # Logo resmi Yumna Garage 165
 └── README.md               # Dokumentasi repositori GitHub
-```
 
----
 
-## 🚀 Cara Menjalankan & Mengganti Foto
+📬 Kontak & Kolaborasi
 
-1. **Clone atau Unduh Repositori**
-   ```bash
-   git clone https://github.com/username-anda/nama-repo-anda.git
-   ```
-2. **Ganti Foto Profil & Logo Bengkel**
-   Letakkan file foto Anda dan logo bengkel di folder yang sama dengan `index.html`, lalu sesuaikan nama filenya pada bagian atas file `script.js`:
-   ```javascript
-   const CONFIG_GAMBAR = {
-       fotoAgung: "agung.png",
-       logoYumnaGarage: "yumna.png"
-   };
-   ```
-3. **Jalankan di Browser**
-   Buka file `index.html` langsung di browser atau gunakan ekstensi **Live Server / Live Preview** di VS Code.
+Nama: Agung Setiyadi Widyanto
 
----
+Sekolah: SMKN 6 Surakarta — Rekayasa Perangkat Lunak (RPL)
 
-## 📬 Kontak & Kolaborasi
+Bengkel: Yumna Garage 165 (Official Sponsored)
 
-- **Nama:** Agung Setiyadi Widyanto
-- **Sekolah:** SMKN 6 Surakarta — Rekayasa Perangkat Lunak (RPL)
-- **Bengkel:** Yumna Garage 165
-- **Domisili:** Sumber, Banjarsari, Surakarta, Jawa Tengah
-- **Email:** `kingagfox@gmail.com`
+Domisili: Sumber, Banjarsari, Surakarta, Jawa Tengah
 
----
-
-<div align="center">
-  <sub>Dibuat dengan dedikasi kode &amp; presisi mesin oleh <strong>Agung Setiyadi Widyanto</strong> &bull; 165</sub>
-</div>
+Email: kingagfox@gmail.com
